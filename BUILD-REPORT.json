@@ -1,1 +1,28 @@
-{"anchor":"n/a (program/v1 judged game, no drand anchor)","authorship_estimate_pct":"about 61% counting the unchanged kit vendor file (1203 lines); about 100% of game code written in-session","checks_passed":"pending local kit check","commit":"pending-push","competition":"best-kart-racer-game-20261222-1600","cutoff_gap":"n/a pre-submit; cover shows grid+track+item boxes+lap+finish at a glance per judge criterion 1","dev_rank":"unknown before submit (2 entries at build start, 50 paid places)","dev_score":"AI-judged pairwise by screenshots + source outline; no local numeric score. Headless full-race simulation: all 8 karts finish 3 laps, 35 item pickups, 9 spins, no NaN.","kit":"fresh kit at ~/workspace/kart-kit-fresh-20261222/best-kart-racer-game-20261222-1600-kit, manifest 24/24 byte-match","lessons_cited":["Judge criterion 1 first: complete kart racer readable in screenshots (grid, items, lap counter, finish).","Kit freshness: fresh kit downloaded build day, per-file manifest verified 24/24, bundle_sha256 alone not trusted.","LICENSE line 1 SPDX-License-Identifier: MIT; README 3 live badges + repo About topics."],"per_trial_latency_ms":"n/a (static game; main.ts copies files and writes dossier)","red_team_items":"self-review: lap-crossing at grid fixed (lap 0 until first crossing), start moved to south straight for cover readability, item rows moved off the grid, results panel shifted so the finish crossing stays visible, pace retuned after simulation showed 13s laps.","screenshots":["screenshots/1-grid.jpg (cover: 8-kart grid, checkered start/finish, item row, LAP 1/3, POS 5TH, minimap, countdown lights)","screenshots/2-drift.jpg (tier-2 drift sparks + boost flames at the hairpin, boardwalk shortcut sign, Lantern Seeker in HUD)","screenshots/3-items.jpg (seeker hit spinning Mira, bubble shield on player, acorn on the line, LAP 3/3)","screenshots/4-finish.jpg (crossing first under the gantry, confetti, YOU WIN banner, results table)"],"tiebreak_metric":"earlier receipt on exact win-rate tie; submitting in round 1 before 05:00 WIB cutoff","time_used_min":"about 25","title":"Lantern Lagoon Grand Prix","total_final_time_s":"under 1s (file copy + dossier build, verified locally)"}
+{
+  "anchor": "n/a (program/v1 judged game, no drand anchor)",
+  "authorship_estimate_pct": "about 61% counting the unchanged kit vendor file (1203 lines); about 100% of game code written in-session",
+  "checks_passed": "7 passed / 1 failed / 16 skipped / 5 at-submission with fresh kit CLI; the single failure is transcripts_present (no bundle passed to check yet, coordinator bundles); license/readme/screenshot/vendor/entrypoint checks pass",
+  "commit": "git HEAD of this repo (full 40-char SHA reported to coordinator)",
+  "competition": "best-kart-racer-game-20261222-1600",
+  "cutoff_gap": "n/a pre-submit; cover shows grid+track+item boxes+lap+finish at a glance per judge criterion 1",
+  "dev_rank": "unknown before submit (2 entries at build start, 50 paid places)",
+  "dev_score": "AI-judged pairwise by screenshots + source outline; no local numeric score. Headless full-race simulation: all 8 karts finish 3 laps, 35 item pickups, 9 spins, no NaN.",
+  "kit": "fresh kit at ~/workspace/kart-kit-fresh-20261222/best-kart-racer-game-20261222-1600-kit, manifest 24/24 byte-match",
+  "lessons_cited": [
+    "Judge criterion 1 first: complete kart racer readable in screenshots (grid, items, lap counter, finish).",
+    "Kit freshness: fresh kit downloaded build day, per-file manifest verified 24/24, bundle_sha256 alone not trusted.",
+    "LICENSE line 1 SPDX-License-Identifier: MIT; README 3 live badges + repo About topics."
+  ],
+  "per_trial_latency_ms": "n/a (static game; main.ts copies files and writes dossier)",
+  "red_team_items": "self-review: lap-crossing at grid fixed (lap 0 until first crossing), start moved to south straight for cover readability, item rows moved off the grid, results panel shifted so the finish crossing stays visible, pace retuned after simulation showed 13s laps.",
+  "screenshots": [
+    "screenshots/1-grid.jpg (cover: 8-kart grid, checkered start/finish, item row, LAP 1/3, POS 5TH, minimap, countdown lights)",
+    "screenshots/2-drift.jpg (tier-2 drift sparks + boost flames at the hairpin, boardwalk shortcut sign, Lantern Seeker in HUD)",
+    "screenshots/3-items.jpg (seeker hit spinning Mira, bubble shield on player, acorn on the line, LAP 3/3)",
+    "screenshots/4-finish.jpg (crossing first under the gantry, confetti, YOU WIN banner, results table)"
+  ],
+  "tiebreak_metric": "earlier receipt on exact win-rate tie; submitting in round 1 before 05:00 WIB cutoff",
+  "time_used_min": "about 25",
+  "title": "Lantern Lagoon Grand Prix",
+  "total_final_time_s": "under 1s (file copy + dossier build, verified locally)"
+}
